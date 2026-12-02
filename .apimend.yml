@@ -1,0 +1,2 @@
+version: 1
+autonomy: draft_pr   # report | issue | draft_pr | pr  (apimend never merges)
