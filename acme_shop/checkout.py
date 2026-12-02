@@ -18,7 +18,7 @@ def checkout(cart_total_cents: int, card_token: str) -> str:
     with httpx.Client(headers=auth_headers(), timeout=TIMEOUT_SECONDS) as client:
         response = client.post(
             "https://api.acmepay.example/v1/charges",
-            json={"amount": cart_total_cents, "currency": "usd", "source": card_token},
+            json={"amount": cart_total_cents, "currency": "usd", "payment_method": card_token},
         )
     response.raise_for_status()
     charge = response.json()
@@ -28,7 +28,7 @@ def checkout(cart_total_cents: int, card_token: str) -> str:
 
 
 async def charge_async(amount_cents: int, currency: str, source: str) -> dict[str, Any]:
-    payload = {"amount": amount_cents, "currency": currency, "source": source}
+    payload = {"amount": amount_cents, "currency": currency, "payment_method": source}
     async with httpx.AsyncClient(timeout=TIMEOUT_SECONDS) as client:
         response = await client.post(
             "https://api.acmepay.example/v1/charges", json=payload, headers=auth_headers()
