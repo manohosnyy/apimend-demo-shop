@@ -32,8 +32,8 @@ jobs:
       - name: Install the repo's own environment (its tests run during verification)
         run: uv sync --locked
       # Third-party actions are pinned to commit SHAs (this job can push and open PRs).
-      # apimend's action is on its S3 branch until that is merged; then this becomes @main.
-      - uses: manohosnyy/apimend/action@feat/s3-github-action
+      # apimend has no releases yet, so this tracks its main branch.
+      - uses: manohosnyy/apimend/action@main
         with:
           manifest: apimend/acmepay-2026-11-01.yaml
           spec: apimend/openapi-2026-05-01.json
