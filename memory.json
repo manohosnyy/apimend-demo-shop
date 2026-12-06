@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "items": {
+    "1": {
+      "number": 1,
+      "kind": "pull_request",
+      "state": "open",
+      "merged": false,
+      "url": "https://github.com/manohosnyy/apimend-demo-shop/pull/1",
+      "release": "acmepay-2026-11-01",
+      "branch": null,
+      "action": "draft_pr",
+      "change_ids": [
+        "acmepay/2026-11-01/charges-source-renamed"
+      ],
+      "change_digests": {},
+      "outcome": null,
+      "closed_at": null
+    }
+  }
+}
