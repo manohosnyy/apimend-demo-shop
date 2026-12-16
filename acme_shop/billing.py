@@ -17,7 +17,7 @@ def create_charge(
         json={
             "amount": amount_cents,
             "currency": currency,
-            "source": source,
+            "payment_method": source,
             **({"description": description} if description else {}),
         },
         headers=auth_headers(),
