@@ -5,7 +5,7 @@
       "number": 1,
       "kind": "pull_request",
       "state": "closed",
-      "merged": false,
+      "merged": true,
       "url": "https://github.com/manohosnyy/apimend-demo-shop/pull/1",
       "release": "acmepay-2026-11-01",
       "branch": null,
@@ -20,7 +20,7 @@
         "rules": [],
         "learned": false
       },
-      "closed_at": "2026-12-16T23:08:12Z"
+      "closed_at": "2026-12-16T23:52:26Z"
     }
   },
   "digest": null
