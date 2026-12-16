@@ -4,7 +4,7 @@
     "1": {
       "number": 1,
       "kind": "pull_request",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "url": "https://github.com/manohosnyy/apimend-demo-shop/pull/1",
       "release": "acmepay-2026-11-01",
@@ -14,8 +14,14 @@
         "acmepay/2026-11-01/charges-source-renamed"
       ],
       "change_digests": {},
-      "outcome": null,
-      "closed_at": null
+      "outcome": {
+        "status": "closed",
+        "reason": null,
+        "rules": [],
+        "learned": false
+      },
+      "closed_at": "2026-12-16T23:08:12Z"
     }
-  }
+  },
+  "digest": null
 }
