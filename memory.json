@@ -21,6 +21,24 @@
         "learned": false
       },
       "closed_at": "2026-12-16T23:52:26Z"
+    },
+    "6": {
+      "number": 6,
+      "kind": "issue",
+      "state": "open",
+      "merged": false,
+      "url": "https://github.com/manohosnyy/apimend-demo-shop/issues/6",
+      "release": "github-2026-03-10",
+      "branch": null,
+      "action": "issue",
+      "change_ids": [
+        "github/2026-03-10/request-property-removed-repos-owner-repo-issues-assignee"
+      ],
+      "change_digests": {
+        "github/2026-03-10/request-property-removed-repos-owner-repo-issues-assignee": "653c639edf9aba00"
+      },
+      "outcome": null,
+      "closed_at": null
     }
   },
   "digest": null
